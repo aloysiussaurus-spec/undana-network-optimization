@@ -5,3 +5,4 @@ matplotlib
 requests
 folium
 streamlit-folium
+openpyxl
