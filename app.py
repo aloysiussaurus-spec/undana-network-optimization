@@ -560,16 +560,17 @@ elif menu == "Manajemen Data Jalur":
             except Exception as e:
                 st.error(f"Gagal mencari lokasi: {e}")
 
-    # Peta dasar OpenStreetMap
-peta = folium.Map(
-    location=[
-        st.session_state.pilih_lat,
-        st.session_state.pilih_lng
-    ],
-    zoom_start=16,
-    control_scale=True,
-    tiles="OpenStreetMap"
-)
+    
+                        # Peta dasar OpenStreetMap
+    st.write("Latitude:", st.session_state.pilih_lat)
+    st.write("Longitude:", st.session_state.pilih_lng)
+
+    peta = folium.Map(
+        location=[-10.153, 123.662],
+        zoom_start=16,
+        control_scale=True,
+        tiles="OpenStreetMap"
+    )
 
     # Tampilkan gedung yang sudah tersimpan
     for _, row in gedung.iterrows():
@@ -614,7 +615,7 @@ peta = folium.Map(
         peta,
         height=480,
         use_container_width=True,
-        key="peta_pilih_gedung",
+        key="peta_pilih_gedung_2026",
         returned_objects=["last_clicked"]
     )
 
