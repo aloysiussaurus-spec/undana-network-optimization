@@ -495,7 +495,7 @@ def tampilkan_google_maps(
               color: lineColor,
               weight: lineWeight,
               opacity: 0.85,
-              dashArray: mst ? null : "6,5"
+              dashArray: {str(mst).lower()} ? null : "6,5"
             }}
           ).addTo(routeLayer);
 
